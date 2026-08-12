@@ -1,0 +1,3 @@
+0 Pombos
+1 Pardais
+2 Cachorro
